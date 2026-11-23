@@ -1,0 +1,7 @@
+# Domain Redirects to Official Primary Domain
+https://jaevents.ae/* https://www.eventswithja.com/:splat 301!
+https://www.jaevents.ae/* https://www.eventswithja.com/:splat 301!
+http://jaevents.ae/* https://www.eventswithja.com/:splat 301!
+http://www.jaevents.ae/* https://www.eventswithja.com/:splat 301!
+https://eventswithja.com/* https://www.eventswithja.com/:splat 301!
+http://eventswithja.com/* https://www.eventswithja.com/:splat 301!
