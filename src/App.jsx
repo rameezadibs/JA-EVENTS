@@ -12,7 +12,9 @@ import ContactFooter from './components/ContactFooter';
 import WhatsAppButton from './components/WhatsAppButton';
 import PrivacyPolicy from './components/PrivacyPolicy';
 import UpcomingEventsPage from './components/UpcomingEventsPage';
+import NotFound from './components/NotFound';
 import { getRouteInfo, navigateTo } from './utils/navigation';
+import { updateSEO, SEO_PAGES } from './utils/seo';
 
 function App() {
   const [route, setRoute] = useState(getRouteInfo);
@@ -22,13 +24,16 @@ function App() {
       const nextRoute = getRouteInfo();
       setRoute(nextRoute);
 
-      if (nextRoute.page === 'home' && nextRoute.hash) {
-        setTimeout(() => {
-          const el = document.querySelector(nextRoute.hash);
-          if (el) {
-            el.scrollIntoView({ behavior: 'smooth' });
-          }
-        }, 50);
+      if (nextRoute.page === 'home') {
+        updateSEO(SEO_PAGES.HOME);
+        if (nextRoute.hash) {
+          setTimeout(() => {
+            const el = document.querySelector(nextRoute.hash);
+            if (el) {
+              el.scrollIntoView({ behavior: 'smooth' });
+            }
+          }, 50);
+        }
       }
     };
 
@@ -37,13 +42,16 @@ function App() {
 
     // Initial check for hash scroll on home load
     const current = getRouteInfo();
-    if (current.page === 'home' && current.hash) {
-      setTimeout(() => {
-        const el = document.querySelector(current.hash);
-        if (el) {
-          el.scrollIntoView({ behavior: 'smooth' });
-        }
-      }, 100);
+    if (current.page === 'home') {
+      updateSEO(SEO_PAGES.HOME);
+      if (current.hash) {
+        setTimeout(() => {
+          const el = document.querySelector(current.hash);
+          if (el) {
+            el.scrollIntoView({ behavior: 'smooth' });
+          }
+        }, 100);
+      }
     }
 
     return () => {
@@ -66,6 +74,11 @@ function App() {
         }} 
       />
     );
+  }
+
+  // 404 Page for Invalid / Unrecognized Routes
+  if (route.page === 'not-found') {
+    return <NotFound />;
   }
 
   // Main Home Page (Exclusive Upcoming section shifted to /upcoming-events)

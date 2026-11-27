@@ -1,7 +1,13 @@
 # Domain Redirects to Official Primary Domain
+http://www.eventswithja.com/* https://www.eventswithja.com/:splat 301!
+https://eventswithja.com/* https://www.eventswithja.com/:splat 301!
+http://eventswithja.com/* https://www.eventswithja.com/:splat 301!
 https://jaevents.ae/* https://www.eventswithja.com/:splat 301!
 https://www.jaevents.ae/* https://www.eventswithja.com/:splat 301!
 http://jaevents.ae/* https://www.eventswithja.com/:splat 301!
 http://www.jaevents.ae/* https://www.eventswithja.com/:splat 301!
-https://eventswithja.com/* https://www.eventswithja.com/:splat 301!
-http://eventswithja.com/* https://www.eventswithja.com/:splat 301!
+
+# Legacy Internal Path Redirects to Canonical URLs
+/upcoming /upcoming-events 301
+/upcoming_events /upcoming-events 301
+/privacy-policy /privacy 301

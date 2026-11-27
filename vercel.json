@@ -32,6 +32,21 @@
       ],
       "destination": "https://www.eventswithja.com/:path*",
       "permanent": true
+    },
+    {
+      "source": "/upcoming",
+      "destination": "/upcoming-events",
+      "permanent": true
+    },
+    {
+      "source": "/upcoming_events",
+      "destination": "/upcoming-events",
+      "permanent": true
+    },
+    {
+      "source": "/privacy-policy",
+      "destination": "/privacy",
+      "permanent": true
     }
   ],
   "rewrites": [

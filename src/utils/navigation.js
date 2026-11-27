@@ -18,9 +18,19 @@ export function getRouteInfo() {
     rawHash === '#privacy' ||
     rawHash === '#privacy-policy';
 
+  const isHome = 
+    decodedPath === '/' || 
+    decodedPath === '' ||
+    decodedPath === '/index.html';
+
   let page = 'home';
-  if (isUpcoming) page = 'upcoming';
-  else if (isPrivacy) page = 'privacy';
+  if (isUpcoming) {
+    page = 'upcoming';
+  } else if (isPrivacy) {
+    page = 'privacy';
+  } else if (!isHome) {
+    page = 'not-found';
+  }
 
   return {
     page,

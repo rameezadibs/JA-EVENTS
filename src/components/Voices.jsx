@@ -237,11 +237,11 @@ export default function Voices() {
         <div className="flex flex-col items-start lg:items-end gap-6 shrink-0">
           <div className="flex flex-col gap-3">
             <p className="text-[9px] font-bold tracking-[0.35em] uppercase text-white/30">Your story could be next.</p>
-            <h4 className="font-serif text-white leading-tight"
+            <h3 className="font-serif text-white leading-tight"
               style={{ fontSize: 'clamp(22px, 2.2vw, 32px)' }}>
               Ready to create something<br />
               <span className="italic text-ja-purple">worth remembering?</span>
-            </h4>
+            </h3>
           </div>
           <div className="flex items-center gap-3">
             <span className="text-[10px] font-bold tracking-[0.35em] text-white/32 uppercase">JA Events</span>

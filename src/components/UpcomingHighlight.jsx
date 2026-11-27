@@ -39,9 +39,9 @@ export default function UpcomingHighlight() {
               <span>UPCOMING EVENT</span>
             </div>
             
-            <h2 className="font-serif text-3xl sm:text-4xl md:text-6xl text-white font-normal tracking-tight">
+            <h1 className="font-serif text-3xl sm:text-4xl md:text-6xl text-white font-normal tracking-tight">
               Chess Tournament
-            </h2>
+            </h1>
             <p className="text-ja-purple text-base sm:text-lg md:text-xl font-semibold mt-1">
               JA Events in collaboration with Signature Chess Club
             </p>
@@ -63,9 +63,9 @@ export default function UpcomingHighlight() {
               <div className="flex items-center justify-between border-b border-white/10 pb-3">
                 <div className="flex items-center gap-2">
                   <Trophy className="w-5 h-5 text-ja-purple" />
-                  <h3 className="font-serif text-lg md:text-xl text-white font-medium">
+                  <h2 className="font-serif text-lg md:text-xl text-white font-medium">
                     Tournament Overview
-                  </h3>
+                  </h2>
                 </div>
                 <span className="text-[11px] font-bold uppercase tracking-wider text-ja-purple bg-ja-purple/20 px-2.5 py-0.5 rounded-full border border-ja-purple/30">
                   Signature Chess Club
@@ -229,9 +229,9 @@ export default function UpcomingHighlight() {
               <span className="text-[11px] uppercase tracking-widest text-ja-purple font-extrabold mb-1 flex items-center gap-1.5">
                 Upcoming Tournament
               </span>
-              <h4 className="text-lg font-bold text-white mb-2">
+              <h3 className="text-lg font-bold text-white mb-2">
                 Chess Tournament
-              </h4>
+              </h3>
               <p className="text-xs text-white/75 mb-5 max-w-sm leading-relaxed">
                 JA Events, in collaboration with Signature Chess Club, invites chess enthusiasts to come together for an exciting tournament built around strategy, focus and competition.
               </p>

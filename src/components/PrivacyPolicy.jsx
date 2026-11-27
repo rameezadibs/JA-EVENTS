@@ -1,7 +1,17 @@
+import { useEffect } from 'react';
 import { motion } from 'framer-motion';
 import { ArrowLeft, Shield, Lock, FileText, CheckCircle2, Eye, Server, RefreshCw, Camera } from 'lucide-react';
+import { updateSEO, SEO_PAGES } from '../utils/seo';
 
 export default function PrivacyPolicy({ onBack }) {
+  useEffect(() => {
+    window.scrollTo({ top: 0, behavior: 'instant' });
+    updateSEO(SEO_PAGES.PRIVACY);
+
+    return () => {
+      updateSEO(SEO_PAGES.HOME);
+    };
+  }, []);
   return (
     <div className="min-h-screen bg-[#1A1026] text-white selection:bg-ja-purple/30 selection:text-white relative overflow-hidden">
       {/* Background Decorative Elements */}
@@ -11,7 +21,7 @@ export default function PrivacyPolicy({ onBack }) {
       {/* Top Bar */}
       <header className="sticky top-0 z-50 bg-[#1A1026]/90 backdrop-blur-xl border-b border-white/10 px-6 py-4">
         <div className="container mx-auto flex items-center justify-between">
-          <a href="#home" onClick={onBack} className="flex items-center gap-3 group">
+          <a href="/" onClick={(e) => { e.preventDefault(); onBack(); }} className="flex items-center gap-3 group">
             <img src="/logo.png" alt="JA Events Logo" className="h-10 w-auto" />
             <span className="font-serif text-lg font-bold text-white tracking-wide">JA Events</span>
           </a>

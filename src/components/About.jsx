@@ -4,8 +4,8 @@ import { ArrowRight } from 'lucide-react';
 
 const fadeUp = {
   hidden: { opacity: 0, y: 30 },
-  visible: { 
-    opacity: 1, 
+  visible: {
+    opacity: 1,
     y: 0,
     transition: { duration: 0.8, ease: [0.16, 1, 0.3, 1] }
   }
@@ -59,21 +59,21 @@ export default function About() {
 
   return (
     <section id="about" className="relative w-full bg-ja-lavender/40 overflow-hidden pt-10 pb-4 lg:pt-14 lg:pb-6">
-      
+
       {/* Ambient background glows */}
       <div className="absolute inset-0 pointer-events-none overflow-hidden">
         <div className="absolute top-1/3 -right-32 w-[650px] h-[650px] bg-ja-lavender rounded-full blur-[150px]" />
         <div className="absolute bottom-0 -left-32 w-[550px] h-[550px] bg-ja-purple/15 rounded-full blur-[160px]" />
-        <div 
+        <div
           className="absolute inset-0 opacity-[0.03] mix-blend-overlay"
           style={{ backgroundImage: 'url("data:image/svg+xml,%3Csvg viewBox=%220 0 200 200%22 xmlns=%22http://www.w3.org/2000/svg%22%3E%3Cfilter id=%22noiseFilter%22%3E%3CfeTurbulence type=%22fractalNoise%22 baseFrequency=%220.7%22 numOctaves=%223%22 stitchTiles=%22stitch%22/%3E%3C/filter%3E%3Crect width=%22100%25%22 height=%22100%25%22 filter=%22url(%23noiseFilter)%22/%3E%3C/svg%3E")' }}
         />
       </div>
 
       <div className="container mx-auto px-6 lg:px-12 relative z-10">
-        
+
         {/* Top Header - Fluid Typographic Statement */}
-        <motion.div 
+        <motion.div
           className="mb-10 lg:mb-14"
           variants={stagger}
           initial="hidden"
@@ -87,7 +87,7 @@ export default function About() {
             </span>
           </motion.div>
 
-          <motion.h2 
+          <motion.h2
             variants={fadeUp}
             className="font-sans text-[clamp(28px,4.5vw,72px)] leading-[1.06] text-ja-charcoal font-semibold tracking-tight max-w-5xl"
           >
@@ -100,9 +100,9 @@ export default function About() {
 
         {/* Narrative & Dynamic Visual Split (Card-less editorial layout) */}
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center mb-12 lg:mb-16">
-          
+
           {/* Left Narrative Text */}
-          <motion.div 
+          <motion.div
             className="lg:col-span-6 space-y-5"
             variants={stagger}
             initial="hidden"
@@ -112,7 +112,7 @@ export default function About() {
             <motion.p variants={fadeUp} className="text-ja-charcoal text-lg sm:text-xl leading-relaxed font-medium">
               JA Events is built around one simple idea — every gathering should create something meaningful. From competitions and creative workshops to corporate experiences, we bring people together through moments designed to inspire, engage and connect.
             </motion.p>
-            
+
             <motion.p variants={fadeUp} className="text-ja-charcoal/70 text-sm sm:text-base leading-relaxed">
               Our events are thoughtfully created to encourage creativity, learning, collaboration and memorable human experiences.
             </motion.p>
@@ -120,7 +120,7 @@ export default function About() {
             {/* Keyword tags */}
             <motion.div variants={fadeUp} className="pt-2 flex flex-wrap items-center gap-3">
               {["CONNECT", "CREATE", "COMPETE", "LEARN", "CELEBRATE"].map((tag, i) => (
-                <span 
+                <span
                   key={i}
                   className="text-xs font-bold tracking-widest text-ja-deep/70 uppercase py-1 border-b border-ja-purple/30 hover:text-ja-purple hover:border-ja-purple transition-colors cursor-default"
                 >
@@ -131,7 +131,7 @@ export default function About() {
           </motion.div>
 
           {/* Right Seamless Media Display (Interactive smooth morphing image canvas) */}
-          <motion.div 
+          <motion.div
             className="lg:col-span-6 relative h-[320px] sm:h-[400px] w-full"
             initial={{ opacity: 0, scale: 0.96 }}
             whileInView={{ opacity: 1, scale: 1 }}
@@ -148,9 +148,9 @@ export default function About() {
                   transition={{ duration: 0.7, ease: [0.16, 1, 0.3, 1] }}
                   className="absolute inset-0 w-full h-full"
                 >
-                  <img 
-                    src="https://res.cloudinary.com/knenwmhg/image/upload/f_auto,q_auto/ChatGPT_Image_Aug_29_2026_11_53_05_AM" 
-                    alt="Who We Are - JA Events" 
+                  <img
+                    src="https://res.cloudinary.com/knenwmhg/image/upload/f_auto,q_auto/ChatGPT_Image_Aug_29_2026_11_53_05_AM"
+                    alt="Who We Are - JA Events"
                     className="w-full h-full object-cover"
                   />
                   <div className="absolute inset-0 bg-gradient-to-t from-ja-charcoal/80 via-ja-charcoal/20 to-transparent" />
@@ -163,9 +163,9 @@ export default function About() {
                   <span className="text-[10px] tracking-[0.25em] font-bold text-ja-lavender uppercase block mb-0.5">
                     Featured Pillar {pillars[activeIdx].num}
                   </span>
-                  <h4 className="font-serif text-xl font-normal">
+                  <h3 className="font-serif text-xl font-normal">
                     {pillars[activeIdx].title} Experience
-                  </h4>
+                  </h3>
                 </div>
                 <div className="px-3 py-1 rounded-full bg-white/20 backdrop-blur-md border border-white/20 text-[10px] font-bold tracking-wider uppercase">
                   {pillars[activeIdx].tag}

@@ -9,14 +9,14 @@ import UpcomingHighlight from './UpcomingHighlight';
 import ContactFooter from './ContactFooter';
 import WhatsAppButton from './WhatsAppButton';
 import { navigateTo } from '../utils/navigation';
+import { updateSEO, SEO_PAGES } from '../utils/seo';
 
 export default function UpcomingEventsPage() {
   useEffect(() => {
     window.scrollTo({ top: 0, behavior: 'instant' });
-    const originalTitle = document.title;
-    document.title = "Upcoming Events | Chess Tournament — JA Events Dubai";
+    updateSEO(SEO_PAGES.UPCOMING);
     return () => {
-      document.title = originalTitle;
+      updateSEO(SEO_PAGES.HOME);
     };
   }, []);
 
@@ -107,7 +107,7 @@ export default function UpcomingEventsPage() {
               <div>
                 <div className="flex items-start gap-3 mb-3">
                   <HelpCircle className="w-5 h-5 text-ja-purple shrink-0 mt-0.5" />
-                  <h4 className="text-base font-bold text-white leading-snug">{faq.q}</h4>
+                  <h3 className="text-base font-bold text-white leading-snug">{faq.q}</h3>
                 </div>
                 <p className="text-xs sm:text-sm text-white/70 leading-relaxed pl-8">
                   {faq.a}
