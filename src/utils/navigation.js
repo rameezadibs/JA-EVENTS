@@ -1,8 +1,18 @@
 // Route normalization and navigation helper
-export function getRouteInfo() {
-  const rawPath = window.location.pathname || '/';
+export function getRouteInfo(initialUrl) {
+  let rawPath = '/';
+  let rawHash = '';
+
+  if (typeof window !== 'undefined') {
+    rawPath = window.location.pathname || '/';
+    rawHash = (window.location.hash || '').toLowerCase();
+  } else if (initialUrl) {
+    const [pathPart, hashPart] = initialUrl.split('#');
+    rawPath = pathPart || '/';
+    rawHash = hashPart ? `#${hashPart.toLowerCase()}` : '';
+  }
+
   const decodedPath = decodeURIComponent(rawPath).trim().toLowerCase().replace(/\/+$/, '') || '/';
-  const rawHash = (window.location.hash || '').toLowerCase();
 
   const isUpcoming = 
     decodedPath === '/upcoming events' ||
@@ -40,7 +50,7 @@ export function getRouteInfo() {
 }
 
 export function navigateTo(url) {
-  if (!url) return;
+  if (!url || typeof window === 'undefined') return;
 
   // External links
   if (

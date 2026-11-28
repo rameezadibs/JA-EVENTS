@@ -39,6 +39,8 @@ export const SEO_PAGES = {
 };
 
 export function updateSEO(config = SEO_PAGES.HOME) {
+  if (typeof document === 'undefined') return;
+
   const {
     title,
     description,

@@ -16,8 +16,8 @@ import NotFound from './components/NotFound';
 import { getRouteInfo, navigateTo } from './utils/navigation';
 import { updateSEO, SEO_PAGES } from './utils/seo';
 
-function App() {
-  const [route, setRoute] = useState(getRouteInfo);
+function App({ initialUrl } = {}) {
+  const [route, setRoute] = useState(() => getRouteInfo(initialUrl));
 
   useEffect(() => {
     const handleLocationChange = () => {
