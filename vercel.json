@@ -1,5 +1,6 @@
 {
-  "cleanUrls": true,
+  "buildCommand": "vite build",
+  "outputDirectory": "dist",
   "redirects": [
     {
       "source": "/:path*",
