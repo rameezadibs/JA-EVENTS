@@ -13,10 +13,10 @@ export const SEO_PAGES = {
     robots: 'index, follow'
   },
   UPCOMING: {
-    title: 'Chess Tournament Dubai – 17 December 2026 | JA Events',
-    description: 'Join JA Events and Signature Chess Club for a chess tournament on 17 December 2026 at Al Mankhool Library, Dubai. Discover event details.',
+    title: 'NEXT GEN. NEXT LEVEL. | Youth Career Workshop Dubai | JA Events',
+    description: 'Build career confidence with JA Events on 16 January 2027 at Al Twar Library, Dubai. Explore career options, interview skills and more. AED 95.',
     canonical: 'https://www.eventswithja.com/upcoming-events',
-    ogImage: 'https://www.eventswithja.com/chess-tournament-december-2026.png',
+    ogImage: 'https://www.eventswithja.com/next-gen-next-level.png',
     ogType: 'website',
     robots: 'index, follow'
   },

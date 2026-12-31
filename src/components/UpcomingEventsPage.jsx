@@ -22,20 +22,20 @@ export default function UpcomingEventsPage() {
 
   const faqs = [
     {
-      q: "Who is this tournament designed for?",
-      a: "JA Events, in collaboration with Signature Chess Club, invites chess enthusiasts to come together for an exciting tournament built around strategy, focus and competition."
+      q: "Who is this workshop designed for?",
+      a: "JA Events presents a practical, engaging workshop for young adults ready to explore their potential—whether finishing school, starting university, or preparing for a first internship or job."
     },
     {
-      q: "When and where will the Chess Tournament take place?",
-      a: "The tournament will take place on 17 December 2026, from 10:00 AM – 1:00 PM at Al Mankhool Library, Dubai."
+      q: "When and where will NEXT GEN. NEXT LEVEL. take place?",
+      a: "The workshop will take place on Saturday, 16 January 2027, from 10 AM – 1 PM at Al Twar Library, Al Qusais, Dubai."
     },
     {
-      q: "How can I register for the tournament?",
-      a: "You can register directly by filling out the official online registration form at forms.gle/CNaTnR8VFo15NvQZ8. For any questions or assistance, contact Angel Joe at +971 52 839 4207."
+      q: "What is the registration fee and how do I register?",
+      a: "The registration fee is AED 95. You can register directly by filling out the official online registration form at forms.gle/heE1U3VNdXA5b7zn8. For any questions or assistance, contact Angel Joe at +971 52 839 4207."
     },
     {
       q: "Are sponsorship opportunities available?",
-      a: "Yes! Sponsors are warmly welcomed. Please reach out to Angel Joe at +971 52 839 4207 to discuss sponsorship and partnership opportunities."
+      a: "Yes! Sponsorship opportunities are available. Please reach out to Angel Joe at +971 52 839 4207 to discuss sponsorship and partnership opportunities."
     }
   ];
 
@@ -69,7 +69,7 @@ export default function UpcomingEventsPage() {
             </button>
 
             <a
-              href="https://forms.gle/CNaTnR8VFo15NvQZ8"
+              href="https://forms.gle/heE1U3VNdXA5b7zn8"
               target="_blank"
               rel="noopener noreferrer"
               className="hidden sm:inline-flex items-center gap-1.5 px-5 py-2 rounded-full bg-ja-purple hover:bg-ja-purple/90 text-white text-xs font-bold uppercase tracking-wider transition-all shadow-md hover:scale-[1.02]"
@@ -94,7 +94,7 @@ export default function UpcomingEventsPage() {
             Frequently Asked Questions
           </h2>
           <p className="text-sm text-white/60 mt-2">
-            Everything you need to know about the upcoming Chess Tournament.
+            Everything you need to know about the upcoming NEXT GEN. NEXT LEVEL. workshop.
           </p>
         </div>
 
@@ -120,10 +120,10 @@ export default function UpcomingEventsPage() {
         {/* WhatsApp Help Prompt */}
         <div className="mt-10 max-w-xl mx-auto text-center bg-ja-purple/20 border border-ja-purple/30 rounded-2xl p-5">
           <p className="text-sm text-white/90 mb-3">
-            Have questions about the Chess Tournament or interested in sponsorship?
+            Have questions about NEXT GEN. NEXT LEVEL. or interested in sponsorship?
           </p>
           <a
-            href="https://wa.me/971528394207?text=Hi%20JA%20Events%2C%20I%20have%20a%20question%20about%20the%20Chess%20Tournament"
+            href="https://wa.me/971528394207?text=Hi%20JA%20Events%2C%20I%20have%20a%20question%20about%20NEXT%20GEN.%20NEXT%20LEVEL."
             target="_blank"
             rel="noopener noreferrer"
             className="inline-flex items-center gap-2 text-xs sm:text-sm font-bold text-white bg-ja-purple px-5 py-2.5 rounded-full hover:bg-ja-purple/90 transition-all shadow-md"
